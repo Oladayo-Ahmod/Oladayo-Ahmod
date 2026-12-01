@@ -1,10 +1,10 @@
-<div align="center">
+ <div align="center">
 
 # Oladayo Ahmod · 0xSpectreSec
 
-**Full-Stack Blockchain Developer · Smart Contract Security Researcher**
+**Full-Stack Blockchain Engineer · Smart Contract Security Researcher**
 
-*Building production systems · Breaking them on purpose · Cyfrin grad*
+*Engineering Web3 systems · Researching protocol security · Building resilient applications*
 
 [![X](https://img.shields.io/badge/X-@0xSpectreSec-black?style=flat-square&logo=x)](https://twitter.com/0xSpectreSec)
 [![GitHub](https://img.shields.io/badge/GitHub-Oladayo--Ahmod-181717?style=flat-square&logo=github)](https://github.com/Oladayo-Ahmod)
@@ -16,30 +16,90 @@
 
 ## About me
 
-Full-stack blockchain developer and smart contract security researcher with 5+ years of engineering experience — 4+ years building across the entire Web3 stack since 2022, with a deliberate security-focused shift since 2025.
+Full-stack blockchain engineer and smart contract security researcher with 5+ years of software engineering experience and a strong focus on Web3 development and protocol security.
 
-My background spans EVM and non-EVM ecosystems — Solidity, Cairo, Rust, Leo (Aleo), TypeScript — giving me end-to-end system intuition that single-chain developers lack. I understand how protocols are architected from every layer, which sharpens how I find where they break.
+My engineering background spans EVM and non-EVM ecosystems, including Solidity, Cairo, Rust, Leo (Aleo), and TypeScript. I combine full-stack development experience with security-focused research to understand protocol architecture, identify implementation weaknesses, and investigate how vulnerabilities affect real-world systems.
 
-One of the few developers who can read and reason about **ZK-native smart contracts** on Aleo, **FHE-based confidential computation** via Fhenix CoFHE, and **Account Abstraction (ERC-4337)** patterns across multiple ecosystems.
+My work covers independent smart contract security assessments, competitive audits, vulnerability analysis, proof-of-concept development, and security testing. I use Foundry fuzzing, invariant testing, and systematic code review to investigate protocol behaviour and validate security assumptions.
+
+My areas of technical interest include DeFi security, ZK-native applications, FHE-based confidential computation, Account Abstraction (ERC-4337), cross-chain systems, and protocol architecture.
+
+Cyfrin Updraft certified auditing graduate.
 
 ---
 
+## Security expertise
 
+**Smart contract security**
+- Reentrancy and cross-function execution
+- Flash loan attacks and economic manipulation
+- Oracle manipulation: spot prices, TWAP, and Uniswap V3
+- ERC-2771 trusted-forwarder spoofing
+- Governance and snapshot manipulation
+- Arbitrary calldata execution
+- Proxy vulnerabilities and storage collisions
+- ABI encoding and signature validation
+- Safe wallet supply-chain exploitation
+- Cross-chain messaging and bridge accounting
+- Referral accounting and attribution vulnerabilities
 
+**DeFi and protocol mechanics**
+- AMM constant-product mechanics
+- Liquidity provider minting and burning
+- Swap routing and flash-swap callbacks
+- CREATE2 pair addressing
+- TWAP oracle design
+- Concentrated liquidity (Uniswap V3)
+- Merkle distributions
+- L2 bridge mechanics
+- Curve StableSwap
 
+**Security toolkit:** Foundry · Slither · Aderyn · Echidna · Hardhat
+
+**Research platforms:** Sherlock · HackenProof · Immunefi · CodeHawks · Guardian
+
+---
+
+## Audit portfolio
+
+Independent protocol assessments and competitive security research.
+
+| # | Project | Platform | Findings / Outcome | Year |
+|---|---|---|---|---|
+| 1 | Wise Telecom Nodes v2 | Private Engagement | Two security issues identified and reproduced; findings reviewed and researcher rewarded by the project team | 2026 |
+| 2 | ThunderLoan (First Flight) | CodeHawks | 2 valid High findings — `deposit()` accepted as a substitute for `repay()`; storage collision on upgrade | 2026 |
+| 3 | Snowman Airdrop (First Flight) | CodeHawks | 1 valid High finding — malformed EIP-712 `MESSAGE_TYPEHASH` breaks wallet-signed claims | 2026 |
+| 4 | Festival Pass (First Flight) | CodeHawks | 1 valid Medium finding — off-by-one in `redeemMemorabilia` supply cap | 2026 |
+| 5 | Alt Fun | Guardian | 1 report submitted | 2026 |
+
+**CodeHawks record:** 4 valid findings across 3 First Flights — 3 High, 1 Medium.
+
+*Private engagement details and contest reports are subject to disclosure restrictions. Public technical write-ups and PoCs are shared where permitted.*
+
+---
+
+## Featured security work
+
+| Project | Description | Stack |
+|---|---|---|
+| [DVDF v4 Solutions](https://github.com/Oladayo-Ahmod/dvdf-solutions) | All 18 challenges solved — flash loans, oracles, governance, proxies, ABI smuggling, and L2 bridges | Solidity · Foundry |
+| [audit-puppy-raffle](https://github.com/Oladayo-Ahmod/audit-puppy-raffle) | Smart contract security assessment — reentrancy and randomness manipulation | Solidity |
+| [audit-thunderloan](https://github.com/Oladayo-Ahmod/audit-thunderloan) | Smart contract security assessment — oracle price manipulation and fee logic | Solidity |
+
+---
 
 ## Featured builds
 
 | Project | Description | Chain | Stack |
-|---------|-------------|-------|-------|
-| [Veilance](https://github.com/Oladayo-Ahmod/veilance) | Privacy-first freelancing platform with ZK milestone escrow · | Aleo | Leo · Next.js · Supabase |
-| [MindCast](https://github.com/blockend-dev/mindcast) | Decentralized podcast platform — live mainnet deployment (registry, ERC-20, staking) | 0G Chain | Solidity · Next.js |
-| [Sealect](https://github.com/blockend-dev/sealect) | FHE-powered confidential decision platform — vendor selection, blind review, KYC gate, private payments | Arbitrum | Solidity · FHE · Next.js |
-| [Neroworks](https://github.com/blockend-dev/neroworks) | Decentralized freelance marketplace with Account Abstraction and Paymaster for gasless onboarding | Nero Chain | Solidity · Next.js · AA |
-| [Conviction Matrix](https://github.com/blockend-dev/Conviction-Matrix) | Real-time institutional signal engine — 9 live API modules, EIP-712 order signing, trade execution | EVM | TypeScript · ethers v6 |
+|---|---|---|---|
+| [Veilance](https://github.com/Oladayo-Ahmod/veilance) | Privacy-first freelancing platform with ZK milestone escrow | Aleo | Leo · Next.js · Supabase |
+| [MindCast](https://github.com/blockend-dev/mindcast) | Decentralized podcast platform with live mainnet deployment, registry, ERC-20, and staking | 0G Chain | Solidity · Next.js |
+| [Sealect](https://github.com/blockend-dev/sealect) | FHE-powered confidential decision platform — vendor selection, blind review, KYC gate, and private payments | Arbitrum | Solidity · FHE · Next.js |
+| [Neroworks](https://github.com/blockend-dev/neroworks) | Decentralized freelance marketplace with Account Abstraction and gasless onboarding | Nero Chain | Solidity · Next.js · AA |
+| [Conviction Matrix](https://github.com/blockend-dev/Conviction-Matrix) | Real-time institutional signal engine with 9 live API modules, EIP-712 signing, and trade execution | EVM | TypeScript · ethers v6 |
 | [dFreelancer](https://github.com/Oladayo-Ahmod/dFreelancer) | Fully on-chain decentralized freelancing platform | Ethereum | Solidity |
-| [DAO dApp](https://github.com/Oladayo-Ahmod/DAO_dApp_Typescript) | Decentralized Autonomous Organisation | Ethereum | Solidity · Next.js · TS |
-| [icp-lottery](https://github.com/Oladayo-Ahmod/icp-lottery) | On-chain lottery | ICP | Rust |
+| [DAO dApp](https://github.com/Oladayo-Ahmod/DAO_dApp_Typescript) | Decentralized autonomous organization application | Ethereum | Solidity · Next.js · TypeScript |
+| [icp-lottery](https://github.com/Oladayo-Ahmod/icp-lottery) | On-chain lottery application | ICP | Rust |
 
 ---
 
@@ -53,7 +113,7 @@ One of the few developers who can read and reason about **ZK-native smart contra
 ![Leo](https://img.shields.io/badge/Leo_(Aleo)-6B21A8?style=flat-square)
 ![FHE](https://img.shields.io/badge/FHE_(Fhenix_CoFHE)-4B0082?style=flat-square)
 
-**Web & backend**
+**Web and backend**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js)
@@ -62,12 +122,13 @@ One of the few developers who can read and reason about **ZK-native smart contra
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel)
 
-**Security tools**
+**Security and development tools**
 
 ![Foundry](https://img.shields.io/badge/Foundry-black?style=flat-square)
 ![Slither](https://img.shields.io/badge/Slither-grey?style=flat-square)
 ![Aderyn](https://img.shields.io/badge/Aderyn-purple?style=flat-square)
 ![Echidna](https://img.shields.io/badge/Echidna-red?style=flat-square)
+![Hardhat](https://img.shields.io/badge/Hardhat-yellow?style=flat-square)
 
 ---
 
@@ -87,10 +148,10 @@ One of the few developers who can read and reason about **ZK-native smart contra
 
 ---
 
-## Full-stack skills
+## Engineering capabilities
 
-| Layer | Skills |
-|-------|--------|
+| Layer | Technologies and capabilities |
+|---|---|
 | Smart contracts | Solidity · Cairo · Rust · Leo (Aleo) · FHE (Fhenix CoFHE) · Account Abstraction (ERC-4337) · Paymaster |
 | Frontend | Next.js · React · TypeScript · Ethers.js · Wagmi · Viem · Starknet.js |
 | Backend | Node.js · Express · PHP · Laravel · TypeScript SDKs · MCP servers |
@@ -99,11 +160,22 @@ One of the few developers who can read and reason about **ZK-native smart contra
 
 ---
 
+## Current focus
+
+- 🔐 **Independent security research:** Assessing smart contract systems, investigating protocol-level risks, and validating vulnerabilities through reproducible proof-of-concept tests.
+- 🛡️ **Protocol security:** Evaluating DeFi architecture, cross-chain integrations, access control, accounting, and economic assumptions.
+- 🧪 **Security testing:** Foundry fuzzing, handler-based invariant testing, and exploit validation.
+- ⚙️ **Blockchain engineering:** Designing and developing production-oriented smart contract systems and full-stack Web3 applications.
+- 🔬 **Emerging technologies:** ZK systems, FHE, privacy-preserving computation, and cross-chain infrastructure.
+
+---
 
 <div align="center">
 
 *"The best auditors aren't just bug hunters — they're builders who understand how things break."*
 
-**Open to:** Private audits · ZK security research · Contest collaborations · Full-stack blockchain consulting
+**Open to:**
+
+Independent security engagements · Private smart contract audits · Web3 security research · Protocol collaborations · Remote blockchain engineering opportunities
 
 </div>
