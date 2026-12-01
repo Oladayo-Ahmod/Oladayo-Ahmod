@@ -66,7 +66,7 @@ Independent protocol assessments and competitive security research.
 
 | # | Project | Platform | Findings / Outcome | Year |
 |---|---|---|---|---|
-| 1 | Wise Telecom Nodes v2 | Private Engagement | Two security issues identified and reproduced; findings reviewed and researcher rewarded by the project team | 2026 |
+| 1 | WiseSoft, LLC (WISE) | Private Engagement | Two security issues identified and reproduced; findings confirmed by the team | 2026 |
 | 2 | ThunderLoan (First Flight) | CodeHawks | 2 valid High findings — `deposit()` accepted as a substitute for `repay()`; storage collision on upgrade | 2026 |
 | 3 | Snowman Airdrop (First Flight) | CodeHawks | 1 valid High finding — malformed EIP-712 `MESSAGE_TYPEHASH` breaks wallet-signed claims | 2026 |
 | 4 | Festival Pass (First Flight) | CodeHawks | 1 valid Medium finding — off-by-one in `redeemMemorabilia` supply cap | 2026 |
